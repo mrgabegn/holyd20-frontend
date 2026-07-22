@@ -16,7 +16,8 @@
     "colyseus.js": "^0.16.22",
     "pixi.js": "^8.19.0",
     "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.1"
   },
   "devDependencies": {
     "@types/react": "^19.2.17",
@@ -26,4 +27,3 @@
     "vite": "^8.1.5"
   }
 }
-
