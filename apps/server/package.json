@@ -1,0 +1,23 @@
+{
+  "name": "@holy-d20/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit --pretty false",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "@colyseus/schema": "^4.0.28",
+    "@holy-d20/shared": "*",
+    "colyseus": "^0.17.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}
+

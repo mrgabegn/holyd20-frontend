@@ -1,0 +1,25 @@
+{
+  "name": "holy-d20",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n WEB,SERVER -c cyan,yellow \"npm run dev -w @holy-d20/web\" \"npm run dev -w @holy-d20/server\"",
+    "dev:web": "npm run dev -w @holy-d20/web",
+    "dev:server": "npm run dev -w @holy-d20/server",
+    "build": "npm run build -w @holy-d20/web && npm run build -w @holy-d20/server",
+    "typecheck": "npm run typecheck -w @holy-d20/web && npm run typecheck -w @holy-d20/server"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3",
+    "typescript": "^7.0.2"
+  }
+}
+
